@@ -98,6 +98,7 @@ footer{
     padding-top: 5px;
     position: absolute;
     z-index: +4;
+    color: #fff;
 }
 
 body::before{
